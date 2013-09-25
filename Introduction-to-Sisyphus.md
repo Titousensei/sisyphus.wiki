@@ -1,5 +1,3 @@
-# Introduction to Sisyphus
-
 A Sisyphus program generally consists of one or several "pushes", which are
 loops through all the rows of the inputs. The example above has 2 pushes. For
 each push, the program will create a Pusher object, and declare the list of
