@@ -74,3 +74,4 @@ Example:
           We write the next line to the output file:
           >> "123\tba1412839b468\n"
 
+[[Previous: Introduction to Sisyphus|Introduction to Sisyphus]] - [[Next: Inputs|Inputs]]
