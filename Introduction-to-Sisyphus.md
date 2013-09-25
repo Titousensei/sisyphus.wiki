@@ -32,3 +32,17 @@ HashMaps), each for a different purpose and with different benefits. These
 hashtables are designed to be persistent and can be saved on disk and loaded
 from disk.
 
+### Documentation
+* [[Schemas]]
+* [[Inputs]]
+* [[Outputs]]
+* [[Keys: Sisyphus native hashtables|Keys]]
+* [[Modifiers: Users custom functions|Modifiers]]
+* [[Pusher: the main processing class|Pusher]]
+* [[Conditional Actions]]
+* [[Break Actions: Interrupting the flow|Break Actions]]
+* [[Sorting]]
+* [[Joining]]
+* [[Other Useful Tools]]
+* [[Common Use Case: Daily Process]]
+* [[Example Implementation]]
