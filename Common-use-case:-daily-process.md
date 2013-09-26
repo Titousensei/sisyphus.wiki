@@ -2,7 +2,7 @@ Since the input files are read-only, the mechanism to update your data is not
 immediately apparent. A very common use case is when a process updating the same
 data set should occur daily.
 
-The recommended solution is to have one directory called "input", containing the
+The recommended setup is to have one directory called "input", containing the
 current data set, and a second directory called "output", where the process is
 going to write the updated data set. A third directory called "tmp" is also
 often useful for all the temporary data. At the end of the process, when the
