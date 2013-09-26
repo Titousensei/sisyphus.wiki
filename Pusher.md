@@ -42,7 +42,7 @@ Example:
 
     // Declaring the Pusher actions and starting the push()
     new Pusher()
-        .always(prod_to_hash) // populate #prod, new ColumnsHashLong could be inline
+        .always(prod_to_hash) // populate #prod
         .ifMiss( bind_prod_hash, new BreakAfter(out_new))
         .ifDiff( bind_prod_hash, new BreakAfter(out_changed))
         .ifMatch(bind_prod_hash, new BreakAfter(out_same))
