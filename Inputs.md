@@ -2,13 +2,12 @@ Inputs are the data that the Pusher iterates on. It populates the current row
 with the entry from a single input at a time, until all the inputs are
 processed.
 
-The most common Inputs are text files, gzipped or not, in TSV format.
+The most common Inputs are text files, gzipped or not, in TSV format:
 
-InputFile: single file, options to skip a header.
-InputFileGroup: wildcard matching of the filenames, read each file in a serial
+* InputFile: single file, options to skip a header.
+* InputFileGroup: wildcard matching of the filenames, read each file in a serial
 manner.
-
-InputBinayFile: single file in binary format, with fixed-length records. Each
+* InputBinayFile: single file in binary format, with fixed-length records. Each
 column can be any number of bytes. Values are presented as decimal or
 hexadecimal.
 
