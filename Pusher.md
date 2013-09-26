@@ -1,6 +1,6 @@
 This is the main processing class.
 
-Declaration of the actions to be done for each row can be chained in a
+The Pusher is use to declare the actions to be done for each row can be chained in a
 script-like declarations. Finally, the push(input) command will start the
 execution.
 
