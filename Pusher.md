@@ -27,8 +27,10 @@ a random sample of the rows.
 
 Example:
 
+    // Schemas a often used multiple times and can bbe declared final static
     String[] data_schema = new String[] { "guid", "category", "url", "title" };
 
+    // Declaring the Inputs, Modifiers, Keys and Outputs
     Input in_data = new InputFileGroup(DIR_INDEX, "newdata.*.gz", data_schema);
 
     KeyBinding bind_prod_hash = KeyMap.load(FILE_PROD_HASH); // [guid, #prod]
@@ -38,8 +40,9 @@ Example:
     Output out_changed  = new OutputFile(FILE_CHANGED, data_schema);
     Output out_same     = new OutputFile(FILE_SAME,    "guid");
 
+    // Declaring the Pusher actions and starting the push()
     new Pusher()
-        .always(prod_to_hash) // populate #prod
+        .always(prod_to_hash) // populate #prod, new ColumnsHashLong could be inline
         .ifMiss( bind_prod_hash, new BreakAfter(out_new))
         .ifDiff( bind_prod_hash, new BreakAfter(out_changed))
         .ifMatch(bind_prod_hash, new BreakAfter(out_same))
