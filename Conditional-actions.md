@@ -26,11 +26,11 @@ A number of built-in tests are provided by the Pusher:
 Many complex tests are provided in com.thefind.sisyphus.test.*
 
 They can compare a column with a value: IfLessThan, IfLessOrEquals,
-IfGreaterThan, IfGreaterOrEquals
+IfGreaterThan, IfGreaterOrEquals, IfEquals, IfNotEquals
 
 They can compare two or more columns: IfColumnsEqual, IfColumnsNotEqual
 
-They can be combined: IfEquals, IfNotEquals IfNot, IfAnd, IfOr
+They can be combined: IfNot, IfAnd, IfOr
 
 Custom tests can be implemented easily, for example IsNumber.
 
