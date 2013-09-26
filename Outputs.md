@@ -8,8 +8,8 @@ columns can be in a different order.
 
 OutputFile: write each row into a file.
 
-Hashtables and HashMaps can be populated using Outputs: OutputKey, OutputKeyMap,
-OutputKeyBinding, OutputHashMap
+Keys and HashMaps can be populated using Outputs: OutputKey, OutputKeyMap,
+OutputKeyBinding, OutputKeyDouble, OutputHashMap
 
 OutputFileSplit (abstract): write each row into one of the files of a group. The
 most used implementation is SplitByOneColumn, where each row goes into the file
