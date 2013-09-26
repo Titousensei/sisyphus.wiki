@@ -9,7 +9,7 @@ them in the log at the end of the push. Example:
 - **debug(n>0)**: print the first n rows
 - **debug(-1)**: print a row for each progress marker (every 1M)
 
-Pusher also has a built-in **profiler()** command, to measure the time taken by each action and print a summary at the end. This is mostly useful when several cpu-intensive Modifiers are used. Please note that the processing will be slower when enabled (about x2-x5).
+[[Pusher]] also has a built-in **profiler()** command, to measure the time taken by each action and print a summary at the end. This is mostly useful when several cpu-intensive Modifiers are used. Please note that the processing will be slower when enabled (about x2-x5).
 
 The class **IOUtils** provides utility methods for file management:
 - **assertSpace()**, **assertDir()**, **assertFile()**: before you start the processing, you can make sure there is enough space on disk, and that the proper files and directories are present.
