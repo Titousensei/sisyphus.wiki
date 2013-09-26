@@ -67,7 +67,9 @@ same as source value.
 
 Finally, all the Key classes have a main method to query a serialized file.
 Example:
-- KeyMap &lt;filepath&gt; [&lt;command&gt;] [&lt;list of hashes or values&gt;]
+
+    KeyMap <filepath\> [<command>] [<list of hashes or values>]
+
 where &lt;command&gt; can be one of:
 - key &lt;list of hashes&gt; (default): lookup the entries with hashes in this list
 - value &lt;list of values&gt;: find the entries with values in this list
