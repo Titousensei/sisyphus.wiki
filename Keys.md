@@ -53,8 +53,8 @@ Keys can also be populated using their corresponding Output wrappers: OutputKey,
 OutputKeyMap, OutputKeyBinding, OutputKeyDouble.
 
 Set operations can be done with the following utility methods:
-- key.filterExclude(Key ref): remove from "key" all keys in "ref".
-- key.filterOnly(Key ref): remove from "key" all keys not in "ref".
+- key.filterExclude(Key ref): remove from "key" all hashes in "ref".
+- key.filterOnly(Key ref): remove from "key" all hashes not in "ref".
 - key.filterExclude(Test tst): remove from "key" all entries
                                 for which "tst" returns true.
 
