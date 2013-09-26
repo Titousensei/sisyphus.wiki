@@ -13,9 +13,9 @@ requires the input of a few columns, and outputs a hash value.
 Schema declaration often uses varargs. You can either use one String[] or
 several String objects to declare your schema.
 
-The pusher keeps the so-called "current row" with one value for each of the
+The Pusher keeps the so-called "current row" with one value for each of the
 columns declared by all the actions. However, each action will only see a subset
-of the current row, called "view". The Pusher will create populate the view for
+of the current row, called "view". The Pusher will populate the view for
 each action using the internal class SchemaAdapter.
 
 Schemas of all the actions are validated before starting the push. The order of
