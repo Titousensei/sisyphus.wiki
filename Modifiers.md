@@ -7,9 +7,9 @@ values. The constructor parameters of most modifiers is in the form
 (string split, for instance), in_value is first and out_values is last, for
 the same reason.
 
-When implementing a Modifier, you only need to implement the method:
-- Declare schema in constructor: super(in_cols, out_cols);
-- implement public void compute(String[] input, String[] result)
+When implementing a Modifier, you only need to implement two things:
+- Constructor, to declare the schema: super(in_cols, out_cols);
+- public void compute(String[] input, String[] result);
 
 The length of String[] input will be exactly the same as the length of in_cols,
 and the length of String[] result will be exactly the same as the length of
