@@ -27,7 +27,7 @@ biggest value of the previous chunk. This way, partially sorted data will have
 less splits.
 
 OutputSortSplit.sortOneFile is a utility method implementing the simplest and
-most used case of sorting just one file on some columns:
+most used case of sorting just one file on some columns. It's equivalent to the following code:
 
     Input in_rows = new InputFile(input_file, file_schema);
     Output sort = new OutputSortSplit(output_file, batch_size, sort_schema, file_schema);
