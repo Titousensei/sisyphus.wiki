@@ -14,13 +14,11 @@ hexadecimal.
 Sisyphus can also iterate through the different types of hashtables:
 InputKey, InputKeyMap, InputKeyBinding
 
-Any iterable Object can get an associated Input, by extending the base class
-Input (abstract).
-
 There is also a few special Inputs used for sorting and joining:
 InputMergeSorted, InputJoinSorted (parallel read, see below)
 
-Custom inputs can be implemented easily by extending the class InputCustom. See
-InputSplitRows in examples for a class that splits merged rows.
+
+Any iterable Object can get an associated Input, by extending the base class
+Input (abstract). Alternatively, custom inputs can be implemented easily by extending the class InputCustom. See InputSplitRows in examples for a class that splits merged rows.
 
 [[Previous: Schemas|Schemas]] - [[Next: Outputs|Outputs]]
