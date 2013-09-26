@@ -28,11 +28,11 @@ per entry in average).
 
 All these classes use the same base class Key, which provide the basic add,
 remove, contains and get operations. They can be serialized to disk and loaded
-from disk (uses java serialization, not compressed). Typically, 100M entries
+from disk (uses java serialization, not compressed). Typically, a 100M-entries
 KeyBinding is saved in 20s, and loaded in 40s. All Keys can be casted to a
-KeySet using key.asKeySet(): this will create a new KeySet with just a pointer
+KeySet using <key>.asKeySet(): this will create a new KeySet with a pointer
 to the hash part of a KeyMap, KeyBinding or KeyDouble (without allocating new
-memory).
+memory, shared with the original object).
 
 When serializing to disk, the filename recommendations are:
 - _key.<keyname>,
