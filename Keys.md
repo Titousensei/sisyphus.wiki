@@ -30,15 +30,15 @@ All these classes use the same base class Key, which provide the basic add,
 remove, contains and get operations. They can be serialized to disk and loaded
 from disk (uses java serialization, not compressed). Typically, a 100M-entries
 KeyBinding is saved in 20s, and loaded in 40s. All Keys can be casted to a
-KeySet using <key>.asKeySet(): this will create a new KeySet with a pointer
+KeySet using &lt;key&gt;.asKeySet(): this will create a new KeySet with a pointer
 to the hash part of a KeyMap, KeyBinding or KeyDouble (without allocating new
 memory, shared with the original object).
 
 When serializing to disk, the filename recommendations are:
-- _key.<keyname>,
-- _map.<keyname>.<valuename>,
-- _bind.<keyname>.<valuename>,
-- _double..<keyname>.<valuename>
+- _key.&lt;keyname&gt;
+- _map.&lt;keyname&gt;.&lt;valuename&gt;
+- _bind.&lt;keyname&gt;.&lt;valuename&gt;
+- _double.&lt;keyname&gt;.&lt;valuename&gt;
 (This not currently enforced, but might be in the future.)
 
 Alternatively, there is a utility method to load from a TSV file (slower than
@@ -67,11 +67,11 @@ same as source value.
 
 Finally, all the Key classes have a main method to query a serialized file.
 Example:
-- KeyMap <filepath> [<command>] [<list of hashes or values>]
-where <command> can be one of:
-- key <list of hashes> (default): lookup the entries with hashes in this list
-- value <list of values>: find the entries with values in this list
-- count <list of values>: "groupby+count" the entries with values in this list
+- KeyMap &lt;filepath&gt; [&lt;command&gt;] [&lt;list of hashes or values&gt;]
+where &lt;command&gt; can be one of:
+- key &lt;list of hashes&gt; (default): lookup the entries with hashes in this list
+- value &lt;list of values&gt;: find the entries with values in this list
+- count &lt;list of values&gt;: "groupby+count" the entries with values in this list
 - prompt: open a shell to lookup hashes
 
 [[Previous: Outputs|Outputs]] - [[Next: Modifiers|Modifiers]]
