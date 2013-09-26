@@ -3,7 +3,7 @@ becomes easy to do special processing that involves some kind of grouping or
 joining.
 
 Sisyphus provides the sorting functionality as an Output, in the form of
-OutputSortSplit. The data is split into large sorted chunks, (sorting is done in memory before writing on disk,) saved into individual files with the same schema.
+OutputSortSplit. The data is split into large sorted chunks, (sorting is done in memory before writing on disk,) and saved into individual files with the same schema.
 
 The user can define the memory allocation (typically 1-10M rows), and the
 comparator to use: RowComparator (the defaul, for String comparisons) and
