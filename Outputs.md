@@ -1,6 +1,6 @@
 Outputs are the data actually used for each row, either stored in files, or in
 memory. File outputs will throw an execution exception by default if the file
-already exists. This is to prevent the process to overwrite its own data by
+already exists. This is to prevent the process overwriting its own data by
 mistake.
 
 Outputs declares their schema, generally only a subset of the current row. The
