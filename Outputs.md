@@ -13,11 +13,11 @@ OutputKeyBinding, OutputKeyDouble, OutputHashMap
 
 OutputFileSplit (abstract): write each row into one of the files of a group. The
 most used implementation is SplitByOneColumn, where each row goes into the file
-with the name corresponding to the content of one column. Re-using the example
-above, one Output could split the DVD titles into one file per "category":
+with the name corresponding to the content of one column. Re-using the same example,
+one Output could split the DVD titles into one file per "category":
 titles_action.tsv.gz, titles_comedy.tsv.gz, etc.
 
-OutputSortSplit: used to sort files. (See "Sorting" below)
+OutputSortSplit: used to sort files. (See [[Sorting]])
 
 Outputs to files also creates a metadata file ".meta.<filename>", which
 currently contains only the schema. This file is just for information at this
