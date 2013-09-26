@@ -11,11 +11,11 @@ GB.)
 typically used for uniqueness detection, or to remember a list of hashes.
 KeySets can hold 126M hashes per GB (8.1 bytes per entry in average).
 
-- KeyMap: the most versatile Key, which keep hash->int-value relationships.
+- KeyMap: the most versatile Key, which keep hash->int relationships.
 Since the value is an int, it can represent a count of things. That's why KeyMap
 provides arithmetic operations for the values, such as increment. KeyMap is used
 to keep counters, indices, 32-bits crcs or ids. KeyMaps can hold 84M
-hash->int-value pairs per GB (12.1 bytes per entry in average).
+hash->int pairs per GB (12.1 bytes per entry in average).
 
 - KeyBinding: used to keep id-to-id bindings (mappings). KeyBinding keeps
 hash-->hash relationships, and thus does not provide arithmetic operations for
