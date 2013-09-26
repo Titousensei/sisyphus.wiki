@@ -16,17 +16,17 @@ several String objects to declare your schema.
 The Pusher keeps the so-called "current row" with one value for each of the
 columns declared by all the actions. However, each action will only see a subset
 of the current row, called "view". The Pusher populates the view for
-each action using the internal class SchemaAdapter.
+each action using the internal class **SchemaAdapter**.
 
 Schemas of all the actions are validated before starting the push. The order of
 the columns in different schemas might be the different, but all the input
 columns of a given action must have been declare as an output column of at least
-one previous step. The Pusher will throw a SchemaException at the start if
+one previous step. The Pusher will throw a **SchemaException** at the start if
 there is any mismatch.
 
 If you're implementing custom Inputs, Outputs, or Modifier that need to remember
 previous rows, please note that views are mutable and you will need to make a
-copy (using System.arrayCopy if necessary)
+copy (using System.arraycopy if necessary)
 
 Example:
 
