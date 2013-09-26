@@ -30,7 +30,7 @@ Example:
     // Schemas a often used multiple times and can bbe declared final static
     String[] data_schema = new String[] { "guid", "category", "url", "title" };
 
-    // Declaring the Inputs, Modifiers, Keys and Outputs
+    // Preparing the Inputs, Modifiers, Keys and Outputs
     Input in_data = new InputFileGroup(DIR_INDEX, "newdata.*.gz", data_schema);
 
     KeyBinding bind_prod_hash = KeyMap.load(FILE_PROD_HASH); // [guid, #prod]
