@@ -11,13 +11,13 @@ Contract:
 Pusher runs the actions sequentially in a single thread, because in most cases
 the I/O is the bottleneck and the processing does not benefit from being multi-
 threaded. If the CPU is the bottleneck (because of some custom modifier, for
-instance), there is an option to run rows in parallel, with the command
-parrallel(num_threads). However, running in parallel will not preserve the row
+instance), there is an option to run rows in multiple threads, with the command
+parallel(num_threads). However, running in parallel will not preserve the row
 order between the input and the output. (The order of the actions is still
 guaranteed.)
 
 Typical speed (depending on the hardware):
-- 2M rpm (rows per minute) for file inputs and file outputs
+- 2M rpm (million rows per minute) for file inputs and file outputs
 - 10M rpm input from files, outputs to memory
 - 100M rpm for memory only processing
 
