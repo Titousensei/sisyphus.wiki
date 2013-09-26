@@ -3,7 +3,7 @@ Tests are a way to do conditional actions depending on the current row.
 A number of built-in tests are provided by the Pusher:
 
 1) no test (Action)
-  - always: no test, the action will always occurs, regardless of the current row.
+  - always: no test, the action will always occurs.
 
 2) direct tests (Action):
   - ifNull: if column is null or empty, then execute action
