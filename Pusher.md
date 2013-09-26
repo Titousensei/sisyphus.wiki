@@ -5,8 +5,8 @@ script-like declarations. Finally, the push(input) command will start the
 execution.
 
 Contract:
-- The order of the rows from the input is preserved in the outputs.
 - The actions will be performed in the order of declaration for each row.
+- The order of the rows from the input is preserved in the outputs.
 
 Pusher runs the actions sequentially in a single thread, because in most cases
 the I/O is the bottleneck and the processing does not benefit from being multi-
