@@ -14,8 +14,7 @@ hexadecimal.
 Sisyphus can also iterate through the different types of [[hashtables|Keys]]:
 **InputKey**, **InputKeyMap**, **InputKeyBinding**, **InputKeyDouble**
 
-There is also a few special Inputs used for [[sorting|Sorting]] and [[joining|Joining]]:
-**InputMergeSorted**, **InputJoinSorted** (parallel read, see [[Sorting]] and [[Joining]])
+There is also a few special Inputs used for [[sorting|Sorting]] and [[joining|Joining]]: **InputMergeSorted**, **InputJoinSorted**
 
 
 Any iterable Object can get an associated Input, by extending the base class
