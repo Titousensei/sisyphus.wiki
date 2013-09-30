@@ -1,13 +1,13 @@
 Each input or action has an input schema and/or an output schema. A schema
 consists of the list of names of columns.
 
-Inputs and Outputs have only one schema. Because of the way actions link to each
+[[Inputs]] and [[Outputs]] have only one schema. Because of the way actions link to each
 other, Inputs have an output schema (the file is read and outputs some columns),
 and Outputs have an input schema (the columns that come in to go out to a file).
 Don't worry too much about that, just remember that they have one schema that
 does what you would expect.
 
-Modifiers have both an input and an output schema. For example, a hash function
+[[Modifiers]] have both an input and an output schema. For example, a hash function
 requires the input of a few columns, and outputs a hash value.
 
 Schema declaration often uses varargs. You can either use one String[] or
@@ -24,8 +24,7 @@ columns of a given action must have been declared as an output column of at leas
 one previous step. The Pusher will throw a **SchemaException** at the start if
 there is any mismatch.
 
-If you're implementing custom Inputs, Outputs, or Modifier that need to remember
-previous rows, please note that views are mutable and you will need to make a
+If you're implementing custom [[Inputs]], [[Outputs]], or [[Modifiers]] that need to remember previous rows, please note that views are mutable and you will need to make a
 copy (using System.arraycopy if necessary)
 
 Example:
