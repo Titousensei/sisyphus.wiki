@@ -63,15 +63,15 @@ Example:
           - Output view = [???]
 
           The modifier populates the output view
-          - Output view = [ba1412839b468]
+          - Output view = [987654321]
 
       The values of the current row are now:
-      * [123, Gaudet, Eric, TheFind, ba1412839b468]
+      * [123, Gaudet, Eric, TheFind, 987654321]
 
           The output file gets its view:
-          - Input view: [123, ba1412839b468]
+          - Input view: [123, 987654321]
 
           We write the next line to the output file:
-          >> "123\tba1412839b468\n"
+          >> "123\t987654321\n"
 
 [[Previous: Introduction to Sisyphus|Home]] - [[Next: Inputs|Inputs]]
