@@ -21,7 +21,7 @@ Here's a few useful Modifier already provided by Sisyphus:
 - **KeyMapSetter**: sets a value of a **KeyMap** to an int (example: to reset the counter)
 - **KeyDeleter**: delete an entry in a Key (can't be used if this key is an input)
 - **ColumnCopy**, **ColumnSwap**: copy or swap the value of one column into another
-- **ColumnSet**: sets the value of a column to an int, long or a String
+- **ColumnSet**: sets the value of a column
 - **ColumnsHashLong**: compute a single hash value for one or more columns combined (useful with Keys)
 - **ColumnTrim**: output column = input removed leading and trailing spaces
 - **ColumnToLower**: output column = input to lower case
