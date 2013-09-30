@@ -22,7 +22,7 @@ hash->hash relationships, and thus does not provide arithmetic operations for
 its values. KeyBinding can hold 63M hash-hash pairs per GB (16.1 bytes per entry
 in average).
 
-- **KeyDouble**: used to arithmetic calculations in a double. Provides increment and
+- **KeyDouble**: used for arithmetic calculations in a double. Provides increment and
 multiply of values. KeyDouble can hold 63M hash->double pairs per GB (16.1 bytes
 per entry in average).
 
