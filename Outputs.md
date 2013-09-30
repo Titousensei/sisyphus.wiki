@@ -19,7 +19,7 @@ titles_action.tsv.gz, titles_comedy.tsv.gz, etc.
 
 **OutputSortSplit**: used to [[sort files|Sorting]].
 
-Outputs to files also creates a metadata file ".meta.<filename>", which
+Outputs to files also creates a metadata file ".meta.&lt;filename&gt;", which
 currently contains only the schema. This file is just for information at this
 time, but future releases will use the data to automatically populate the schema
 of inputs and enforce column sorting verifications for joins.
