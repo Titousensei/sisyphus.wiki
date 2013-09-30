@@ -13,7 +13,7 @@ When implementing a Modifier, you only need to implement two things:
 
 The length of String[] input will be exactly the same as the length of in_cols,
 and the length of String[] result will be exactly the same as the length of
-out_cols.
+out_cols. Their values will be in the same order as their corresponding schema declaration.
 
 Here's a few useful Modifier already provided by Sisyphus:
 - **KeyMapIncrement**: increment the value of a **KeyMap** entry by a number
