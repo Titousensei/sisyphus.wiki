@@ -40,7 +40,7 @@ When serializing to disk, the filename recommendations are:
 (This not currently enforced, but might be in the future.)
 
 Alternatively, there is a utility method to load from a TSV file (slower than
-serialization):
+deserialization):
 - **Key.loadFromFile()**: load 1 or 2 columns from a TSV file
 
 All Keys are iterable, and can be used as an Input using their corresponding
