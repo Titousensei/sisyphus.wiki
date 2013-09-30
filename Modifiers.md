@@ -19,7 +19,7 @@ Here's a few useful Modifier already provided by Sisyphus:
 - **KeyMapIncrement**: increment the value of a **KeyMap** entry by a number
 - **KeyMapGetter**: read a value of a **KeyMap** into a column
 - **KeyMapSetter**: sets a value of a **KeyMap** to an int (example: to reset the counter)
-- **KeyDeleter**: delete an entry in a Key
+- **KeyDeleter**: delete an entry in a Key (can't be used if this key is an input)
 - **ColumnCopy**, **ColumnSwap**: copy or swap the value of one column into another
 - **ColumnSet**: sets the value of a column to an int, long or a String
 - **ColumnsHashLong**: compute a single hash value for one or more columns combined (useful with Keys)
