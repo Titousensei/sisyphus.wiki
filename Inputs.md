@@ -11,10 +11,10 @@ manner.
 column can be any number of bytes. Values are presented as decimal or
 hexadecimal.
 
-Sisyphus can also iterate through the different types of [[Keys|hashtables]]:
+Sisyphus can also iterate through the different types of [[hashtables|Keys]]:
 **InputKey**, **InputKeyMap**, **InputKeyBinding**, **InputKeyDouble**
 
-There is also a few special Inputs used for [[Sorting|sorting]] and [[Joining|joining]]:
+There is also a few special Inputs used for [[sorting|Sorting]] and [[joining|Joining]]:
 **InputMergeSorted**, **InputJoinSorted** (parallel read, see [[Sorting]] and [[Joining]])
 
 
