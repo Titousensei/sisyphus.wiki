@@ -8,7 +8,7 @@ columns can be in a different order.
 
 **OutputFile**: write each row into a file.
 
-Keys and HashMaps can be populated using Outputs: **OutputKey**, **OutputKeyMap**,
+[[Keys]] and HashMaps can be populated using Outputs: **OutputKey**, **OutputKeyMap**,
 **OutputKeyBinding**, **OutputKeyDouble**, **OutputHashMap**
 
 **OutputFileSplit** (abstract): write each row into one of the files of a group. The
@@ -17,7 +17,7 @@ with the name corresponding to the content of one column. Re-using the same exam
 one Output could split the DVD titles into one file per "category":
 titles_action.tsv.gz, titles_comedy.tsv.gz, etc.
 
-**OutputSortSplit**: used to sort files. (See [[Sorting]])
+**OutputSortSplit**: used to [[sort files|Sorting]].
 
 Outputs to files also creates a metadata file ".meta.<filename>", which
 currently contains only the schema. This file is just for information at this
