@@ -20,7 +20,7 @@ each action using the internal class **SchemaAdapter**.
 
 Schemas of all the actions are validated before starting the push. The order of
 the columns in different schemas might be the different, but all the input
-columns of a given action must have been declare as an output column of at least
+columns of a given action must have been declared as an output column of at least
 one previous step. The Pusher will throw a **SchemaException** at the start if
 there is any mismatch.
 
