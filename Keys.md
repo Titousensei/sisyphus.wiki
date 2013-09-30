@@ -44,9 +44,9 @@ deserialization):
 - **Key.loadFromFile()**: load 1 or 2 columns from a TSV file
 
 All Keys are iterable, and can be used as an Input using their corresponding
-Input wrapper: **InputKey**, **InputKeyMap**, **InputKeyBinding**, **InputKeyDouble**. Their schema is carried automatically.
+[[Input|Inputs]] wrapper: **InputKey**, **InputKeyMap**, **InputKeyBinding**, **InputKeyDouble**. Their schema is carried automatically.
 
-Keys can also be populated using their corresponding Output wrappers: **OutputKey**,
+Keys can also be populated using their corresponding [[Output|Outputs]] wrappers: **OutputKey**,
 **OutputKeyMap**, **OutputKeyBinding**, **OutputKeyDouble**.
 
 Set operations can be done with the following utility methods:
