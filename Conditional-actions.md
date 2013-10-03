@@ -12,9 +12,7 @@ A number of built-in tests are provided by the Pusher:
 3) Key-only tests: **(Key, Action)**
   - **ifFound()**: if Key contains hash, then execute action
   - **ifMiss()**: if Key does not contain hash, then execute action
-  - **ifDup()**: if Key already contains hash, execute Action; also store hash,
-           and value if present. This is a combination of the frequent usage
-           pattern to find duplicates: **ifFound** + **always(OutputKey)**.
+  - **ifDup()**: if Key already contains hash, execute Action; also store hash, and value. This is a combination of the frequent usage pattern to find duplicates: **ifFound** + **always(OutputKey)**.
 
 4) Key+value tests: **(KeyMap/KeyBinding/KeyDouble, Action)**
   - **ifMatch()**: if Key contains hash, and value is the same, then execute action
