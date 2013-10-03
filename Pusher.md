@@ -20,7 +20,7 @@ a random sample of the rows.
 
 Example:
 
-    // Schemas a often used multiple times and can be declared final static
+    // Schemas are often used multiple times and can be declared final static
     String[] data_schema = new String[] { "guid", "category", "url", "title" };
 
     // Preparing the Inputs, Modifiers, Keys and Outputs
