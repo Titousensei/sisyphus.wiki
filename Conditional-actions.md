@@ -9,7 +9,7 @@ A number of built-in tests are provided by the Pusher:
   - **ifNull()**: if column is null or empty, then execute action
   - **ifNotNull()**: if column is not null and not empty, then execute action
 
-3) Key-only tests: **(KeySet/KeyMap/KeyBinding/KeyDouble, Action)**
+3) Key-only tests: **(Key, Action)**
   - **ifFound()**: if Key contains hash, then execute action
   - **ifMiss()**: if Key does not contain hash, then execute action
   - **ifDup()**: if Key already contains hash, execute Action; also store hash,
