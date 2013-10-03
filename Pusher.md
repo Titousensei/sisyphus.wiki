@@ -26,7 +26,7 @@ Example:
     // Preparing the Inputs, Modifiers, Keys and Outputs
     Input in_data = new InputFileGroup(DIR_INDEX, "newdata.*.gz", data_schema);
 
-    KeyBinding bind_prod_hash = KeyMap.load(FILE_PROD_HASH); // [guid, #prod]
+    KeyBinding bind_prod_hash = KeyMap.load(FILE_PROD_HASH, "guid", "#prod");
     Modifier prod_to_hash = new ColumnsHashLong("#prod", "category", "title");
 
     Output out_new      = new OutputFile(FILE_NEW,     data_schema);
