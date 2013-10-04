@@ -7,12 +7,11 @@ Here's the code corresponding to the DVDs example from the README.
         .always(new KeyMapIncrement(rented, 1))
         .push(new InputFile("rented.txt", "title));
   
-    // second push: do the same loop as before, with one more operation
+    // second push
     static final String[] SCHEMA = new String[] {
         "title", "category", "msrp", "price", "num_rented"
     };
   
-    // second push: read the data and update the columns
     Input in_daily    = new InputFile("dvd.tsv.gz", SCHEMA);
     Modifier sale_mod = new SalePrice("price", "msrp", 0.9);
     Output out_daily  = new OutputFile("dvd_new.tsv.gz", SCHEMA);
