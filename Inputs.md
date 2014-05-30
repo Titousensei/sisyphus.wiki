@@ -17,8 +17,9 @@ Sisyphus can also iterate through the different types of hashtables:
 There is also a few special Inputs used for sorting and joining:
 **InputMergeSorted**, **InputJoinSorted** (parallel read, see [[Sorting]] and [[Joining]])
 
-
-Any iterable Object can get an associated Input, by extending the base class
-**Input** (abstract). Alternatively, custom inputs can be implemented easily by extending the class **InputCustom**. See **InputSplitRows** in examples for a class that splits merged rows.
+Custom inputs can be implemented easily by extending a base class:
+* **InputYielder**: the simplest way is to implement an input, where you can use a generator pattern. See **examples.InputRange** for a class that generate rows with a counter.
+* **InputCustom**: to chain input pre-processing, similar to chaining java Streams. See **examples.InputSplitRows** for a class that splits merged rows.
+* **Input**: of course, you always have the option to extend the most generic base class.
 
 [[Previous: Schemas|Schemas]] - [[Next: Outputs|Outputs]]
