@@ -3,18 +3,16 @@ Tests are a way to do conditional actions depending on the current row.
 A number of built-in tests are provided by the Pusher:
 
 1) no test **(Action)**
-  - **always()**: no test, the action will always occurs.
+  - **always()**: no test, the action will be applied to every row.
 
 2) direct tests **(Action)**
   - **ifNull()**: if column is null or empty, then execute action
   - **ifNotNull()**: if column is not null and not empty, then execute action
 
-3) Key-only tests: **(KeySet/KeyMap/KeyBinding/KeyDouble, Action)**
+3) Key-only tests: **(Key, Action)**
   - **ifFound()**: if Key contains hash, then execute action
   - **ifMiss()**: if Key does not contain hash, then execute action
-  - **ifDup()**: if Key already contains hash, execute Action; also store hash,
-           and value if present. This is a combination of the frequent usage
-           pattern to find duplicates: **ifFound** + **always(OutputKey)**.
+  - **ifDup()**: if Key already contains hash, execute Action; also store hash, and value. This is a combination of the frequent usage pattern to find duplicates: **ifFound** + **always(OutputKey)**.
 
 4) Key+value tests: **(KeyMap/KeyBinding/KeyDouble, Action)**
   - **ifMatch()**: if Key contains hash, and value is the same, then execute action

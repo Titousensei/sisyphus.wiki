@@ -22,7 +22,7 @@ hash->hash relationships, and thus does not provide arithmetic operations for
 its values. KeyBinding can hold 63M hash-hash pairs per GB (16.1 bytes per entry
 in average).
 
-- **KeyDouble**: used to arithmetic calculations in a double. Provides increment and
+- **KeyDouble**: used for arithmetic calculations in a double. Provides increment and
 multiply of values. KeyDouble can hold 63M hash->double pairs per GB (16.1 bytes
 per entry in average).
 
@@ -40,13 +40,13 @@ When serializing to disk, the filename recommendations are:
 (This not currently enforced, but might be in the future.)
 
 Alternatively, there is a utility method to load from a TSV file (slower than
-serialization):
+deserialization):
 - **Key.loadFromFile()**: load 1 or 2 columns from a TSV file
 
 All Keys are iterable, and can be used as an Input using their corresponding
-Input wrapper: **InputKey**, **InputKeyMap**, **InputKeyBinding**, **InputKeyDouble**. Their schema is carried automatically.
+[[Input|Inputs]] wrapper: **InputKey**, **InputKeyMap**, **InputKeyBinding**, **InputKeyDouble**. Their schema is carried automatically.
 
-Keys can also be populated using their corresponding Output wrappers: **OutputKey**,
+Keys can also be populated using their corresponding [[Output|Outputs]] wrappers: **OutputKey**,
 **OutputKeyMap**, **OutputKeyBinding**, **OutputKeyDouble**.
 
 Set operations can be done with the following utility methods:

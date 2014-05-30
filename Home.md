@@ -5,8 +5,8 @@ A Sisyphus program generally consists of one or several "pushes", which are
 loops through all the rows of the inputs. The DVDs example in the README has 2 pushes. For
 each push, the program will create a Pusher object, and declare the list of
 actions to apply to each row (which can be modifications, lookups and outputs).
-Finally, the program will tell the Pusher to push() the ouputs, which will start
-the process of reading the inputs and processing the data.
+Finally, the program will tell the Pusher to push() the inputs, which will start
+the process of reading and processing the data.
 
 Inputs of a push are processed as a single stream of rows. For each row, all
 the actions will be executed (some actions can have an if condition). There's
