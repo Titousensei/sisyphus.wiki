@@ -7,10 +7,13 @@ current data set, and a second directory called "output", where the process is
 going to write the updated data set. A third directory called "tmp" is also
 often useful for all the temporary data. At the end of the process, when the
 "output" directory is fully populated, the "tmp" directory can be deleted, the
-"input" directory is either deleted or renamed "input.old" of archiving, and the
+"input" directory is either deleted or renamed "input.old" for archiving, and the
 "output" directory is renamed "input", ready of the next day.
 
-For best throughput, the "tmp" directory should be on a different physical disk than "input" and "output". This is because most Sisyphus programs will do first read(input) and write(tmp), then read(tmp) and write(output), and finally move output to input.
+For best throughput, the "tmp" directory should be on a different physical
+disk than "input" and "output".  This is because most Sisyphus programs will
+do first read(input) and write(tmp), then read(tmp) and write(output), and
+finally move output to input.
 
 This setup is recommended for most Sisyphus programs, because it preserves and
 separates the input data from the output data. If there was any problem during

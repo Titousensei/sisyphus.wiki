@@ -31,7 +31,7 @@ Implementation of the sales price computation:
     {
       protected final double price_coef_;
   
-      public ColumnCopy(String outcol, String incol, double price_coef)
+      public SalePrice(String outcol, String incol, double price_coef)
       {
         super(new String[] { incol }, new String[] { outcol });
         price_coef_ = price_coef;
@@ -45,6 +45,7 @@ Implementation of the sales price computation:
         }
         catch (NumberFormatException nfex) {
           result[0] = null;
+          warning("Unparsable msrp");
         }
       }
     }

@@ -44,7 +44,7 @@ Example:
       The overall schema for the "current row" will be:
       * [id, lastname, firstname, company, hashvalue]
 
-      Now we start the push. The current row contains has not yet been populated
+      Now we start the push. The current row has not yet been populated
       and might contain data from the previous rows that we must ignore.
       * [???, ???, ???, ???, ???]
 
