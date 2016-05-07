@@ -5,7 +5,7 @@ Here's the code corresponding to the DVDs example from the README.
     new Pusher()
         .always(new ColumnHashLong("#title", "title"))  // long=hash(string)
         .always(new KeyMapIncrement(rented, 1))
-        .push(new InputFile("rented.txt", "title));
+        .push(new InputFile("rented.txt", "title"));
   
     // second push
     static final String[] SCHEMA = new String[] {
